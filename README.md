@@ -1,2 +1,20 @@
-<img width="1617" height="897" alt="image" src="https://github.com/user-attachments/assets/395a6e17-e86d-4932-a8d5-1b233619dbc3" /># hospital-management-system
-A web-based Hospital Management System built with Java to streamline patient registration, appointment scheduling, and medical records management.
+# Hospital Management System
+
+A **Java-based** Hospital Management System designed to manage patients, doctors, and appointments using object-oriented programming (OOP) principles.
+
+## Project Structure
+- `Main.java` – Entry point of the application
+- `Hospital.java` – Core hospital management logic
+- `Patient.java` – Patient entity and details
+- `Doctor.java` – Doctor entity and details
+- `Appointment.java` – Appointment scheduling and linking
+
+## Tech Stack
+- **Language:** Java (OOP)
+
+## How to Run Locally
+```bash
+git clone [https://github.com/pratikmandavkar21/hospital-management-system.git](https://github.com/pratikmandavkar21/hospital-management-system.git)
+cd hospital-management-system
+javac *.java
+java Main
