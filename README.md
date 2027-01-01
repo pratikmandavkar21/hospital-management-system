@@ -14,7 +14,7 @@ A **Java-based** Hospital Management System designed to manage patients, doctors
 
 ## How to Run Locally
 ```bash
-git clone [https://github.com/pratikmandavkar21/hospital-management-system.git](https://github.com/pratikmandavkar21/hospital-management-system.git)
+git clone https://github.com/pratikmandavkar21/hospital-management-system.git(https://github.com/pratikmandavkar21/hospital-management-system.git)
 cd hospital-management-system
 javac *.java
 java Main
